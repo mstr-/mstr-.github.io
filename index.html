@@ -3,25 +3,94 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Test Page</title>
-    <style>
-      body {
-        margin: 0;
-        font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
-        line-height: 1.5;
-        padding: 2rem 1rem;
-      }
-
-      main {
-        max-width: 720px;
-        margin: 0 auto;
-      }
-    </style>
+    <title>mstr-.github.io</title>
+    <meta name="description" content="Personal index of software, experiments and technical notes." />
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <main>
-      <h1>Test Page</h1>
-      <p>Minimal static HTML page for verifying rendering and local serving.</p>
-    </main>
+    <div class="wrap">
+      <header class="site-header">
+        <div class="header-top">
+          <h1 class="site-title"><a href="./">mstr-.github.io</a></h1>
+          <nav class="site-nav" aria-label="Primary">
+            <a href="#projects">projects</a>
+            <a href="#releases">releases</a>
+            <a href="#notes">notes</a>
+            <a href="#about">about</a>
+          </nav>
+        </div>
+        <p class="site-tagline">The official AI slop distribution platform.</p>
+      </header>
+
+      <main>
+        <section id="projects" aria-labelledby="projects-heading">
+          <div class="section-head">
+            <h2 id="projects-heading">projects</h2>
+          </div>
+
+          <div class="project-list">
+            <article class="project" data-kind="browser">
+              <a class="project-shot" href="projects/mercenary/" aria-label="View Mercenary: Escape from Targ project page">
+                <img src="assets/mercenary.jpg" alt="Mercenary: Escape from Targ running in WebGPU" width="320" height="200" />
+              </a>
+              <div class="project-body">
+                <div class="project-title-row">
+                  <h3 class="project-title"><a href="projects/mercenary/">Mercenary: Escape from Targ</a></h3>
+                  <span class="project-version">v1.0.0</span>
+                </div>
+                <div class="badges">
+                  <span class="badge">webgpu</span>
+                </div>
+                <p class="project-desc">Paul Woakes&#x27;s Mercenary (1985)—arguably the first 3D open-world game—drops you onto planet Targ after a crash landing and leaves your escape entirely up to you. With multiple exit paths, a seamless continuous world, ground and flying vehicles, exploration, and combat, it pioneered sandbox freedom decades before the label existed. Explore the glorious wireframe city rebuilt in WebGPU from the Commodore 64 version (press F4 to see the original rendering style). Sightseeing on planet Targ has never looked better.</p>
+                <div class="project-links">
+                  <a class="action-live" href="projects/mercenary/play.html">play in browser</a> <a href="projects/mercenary/">details</a> <span class="project-meta">requires WebGPU</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="releases" aria-labelledby="releases-heading">
+          <div class="section-head">
+            <h2 id="releases-heading">releases</h2>
+          </div>
+          <table class="entry-table">
+            <tbody>
+              <tr>
+                <td class="entry-date">2026-12-29</td>
+                <td>
+                  <a href="projects/mercenary/"><strong>Mercenary: Escape from Targ</strong></a><span class="entry-ver">v1.0.0</span>
+                  — Initial release with intro sequence, game fully playable.
+                </td>
+                <td><a href="projects/mercenary/play.html">[play]</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section id="notes" aria-labelledby="notes-heading">
+          <div class="section-head">
+            <h2 id="notes-heading">notes</h2>
+          </div>
+          <ul class="notes-list">
+
+          </ul>
+        </section>
+
+        <section id="about" aria-labelledby="about-heading">
+          <div class="section-head">
+            <h2 id="about-heading">about</h2>
+          </div>
+          <div class="prose">
+            <p>Software, experiments, LLM powered conversions, occasional notes.</p>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <span>mstr-.github.io — Est. 2026</span>
+        <span><a href="https://github.com/mstr-">github</a></span>
+      </footer>
+    </div>
   </body>
 </html>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <rect width="320" height="200" fill="#15523c"/>
+  <g stroke="#2a7d5e" stroke-width="1">
+    <path d="M0 40H320M0 80H320M0 120H320M0 160H320"/>
+    <path d="M40 0V200M80 0V200M120 0V200M160 0V200M200 0V200M240 0V200M280 0V200"/>
+  </g>
+  <g fill="none" stroke="#edf5f1" stroke-width="1.5" stroke-linejoin="round">
+    <polygon points="160,54 220,86 160,118 100,86"/>
+    <polygon points="100,86 160,118 160,158 100,126"/>
+    <polygon points="220,86 160,118 160,158 220,126"/>
+    <polygon points="160,34 190,50 160,66 130,50" stroke="#e6ff8a" fill="#227557" fill-opacity="0.7"/>
+    <path d="M130,50V82M190,50V82M160,66V98" stroke="#e6ff8a"/>
+  </g>
+  <rect x="8" y="8" width="58" height="18" fill="#1b664b" stroke="#e6ff8a"/>
+  <text x="15" y="21" font-family="monospace" font-size="10" fill="#e6ff8a">WEBGPU</text>
+  <text x="310" y="190" text-anchor="end" font-family="monospace" font-size="9" fill="#c4dfd2">placeholder 16:10</text>
+</svg>

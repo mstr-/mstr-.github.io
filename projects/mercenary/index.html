@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mercenary: Escape from Targ — mstr-.github.io</title>
+    <link rel="stylesheet" href="../../style.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="site-header">
+        <div class="header-top">
+          <h1 class="site-title"><a href="../../">mstr-.github.io</a></h1>
+          <nav class="site-nav" aria-label="Primary">
+            <a href="../../#projects">projects</a>
+            <a href="../../#releases">releases</a>
+            <a href="../../#notes">notes</a>
+            <a href="../../#about">about</a>
+          </nav>
+        </div>
+        
+      </header>
+
+      <main class="prose">
+        <p class="crumb"><a href="../../">index</a> / projects / mercenary</p>
+
+        <div class="project-hero">
+          <div class="project-title-row">
+            <h1>Mercenary: Escape from Targ</h1>
+            <span class="project-version">v1.0.0</span>
+          </div>
+          <div class="badges">
+            <span class="badge">webgpu</span>
+          </div>
+          <p class="project-desc">Paul Woakes&#x27;s Mercenary (1985)—arguably the first 3D open-world game—drops you onto planet Targ after a crash landing and leaves your escape entirely up to you. With multiple exit paths, a seamless continuous world, ground and flying vehicles, exploration, and combat, it pioneered sandbox freedom decades before the label existed. Explore the glorious wireframe city rebuilt in WebGPU from the Commodore 64 version (press F4 to see the original rendering style). Sightseeing on planet Targ has never looked better.</p>
+          <div class="hero-actions">
+            <a class="btn btn-live" href="play.html">play in browser</a>
+          </div>
+        </div>
+
+        <figure class="screenshot-frame">
+          <img src="../../assets/mercenary.jpg" alt="Mercenary: Escape from Targ running in WebGPU" width="640" height="400" />
+          <figcaption>Classic 1985 C64 Mercenary: Escape from Targ running directly in the browser on an emulated 6502/SuperCPU core with an HD WebGPU renderer, Benson G9-ST console for 16 bit versions, and embedded companion docs.</figcaption>
+        </figure>
+        <section>
+          <div class="section-head"><h2>details</h2></div>
+          <dl class="meta-grid">
+            <dt>runtime</dt><dd>Browser (WebGPU required)</dd> <dt>docs</dt><dd>Includes embedded Manual, Hint Guide, Targ Survival Guide, and Interlude on Targ</dd> <dt>version</dt><dd>v1.0.0 (2026-12-29)</dd>
+          </dl>
+        </section>
+
+        <section>
+          <p>This project brings the 1985 classic Mercenary: Escape from Targ into the browser as a single self-contained HTML file powered by a custom 6502/SuperCPU emulator, a WebGPU HD vector renderer, and Amiga audio and HUD assets.</p>
+
+<h2>1. SuperCPU 20 MHz Emulation</h2>
+
+<p>The original unmodified mercenary.prg runs in a JavaScript 6502 core with 20× SuperCPU turbo emulation.</p>
+
+<h2>2. Dual C64 / HD WebGPU Renderer</h2>
+
+<p>Players can toggle between exact C64 raster output and an HD WebGPU vector view (F4). In HD mode, the renderer intercepts 3D camera-space coordinates directly to bypass 6502 near-plane clipping overflows, draws the entire 16×16 city grid with distance fog and handles interior lighting, elevator effects, starfields, sights, and enemy-hit flashes directly from live 6502 state. Quality-of-life additions include a subtle level-flight snapping and landmark/street name HUD labels.</p>
+
+<h2>3. Amiga Console &amp; Paula Audio</h2>
+
+<p>The bottom panel composites live C64 gauges, onto the Amiga Benson G9-ST console. Sound effects use Web Audio playing real Amiga chip-RAM buffers and decay envelopes extracted by disassembling the Amiga audio routines.</p>
+
+<h2>4. Single-File Packaging &amp; Saves</h2>
+
+<p>Emulator, PRG data, HUD/audio buffers, client-side save/load system, and four companion manuals (MANUAL, HINT GUIDE, TARG SURVIVAL GUIDE, and INTERLUDE ON TARG novella) into one portable HTML file.</p>
+        </section>
+        <section>
+          <div class="section-head"><h2>changelog</h2></div>
+          <table class="entry-table">
+            <tbody>
+              <tr>
+                <td class="entry-date">2026-12-29</td>
+                <td><strong>v1.0.0</strong> — Initial release with intro sequence, game fully playable.</td>
+                <td><a href="play.html">[play]</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <span><a href="../../">&larr; back to index</a></span>
+        <span><a href="https://github.com/mstr-">github</a></span>
+      </footer>
+    </div>
+  </body>
+</html>

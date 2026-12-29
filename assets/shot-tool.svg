@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <rect width="320" height="200" fill="#15523c"/>
+  <rect x="20" y="20" width="280" height="160" fill="#227557" stroke="#5aa98c" stroke-width="1.2"/>
+  <text x="32" y="44" font-family="monospace" font-size="10" fill="#ffffff">$ pkt-scratch dump sample.bin</text>
+  <g font-family="monospace" font-size="9.5" fill="#c4dfd2">
+    <text x="32" y="68">0000: 4d 53 54 52 01 00 2a ff  MSTR..*.</text>
+    <text x="32" y="86">0008: 10 04 00 00 de ad be ef  ........</text>
+    <text x="32" y="104" fill="#e6ff8a">0010: 57 45 42 47 50 55 21 0a  WEBGPU!.</text>
+    <text x="32" y="122">0018: 00 00 00 00 7f 45 4c 46  .....ELF</text>
+    <text x="32" y="140">0020: 02 01 01 00 00 00 00 00  ........</text>
+  </g>
+  <rect x="32" y="152" width="6" height="11" fill="#e6ff8a"/>
+  <text x="310" y="193" text-anchor="end" font-family="monospace" font-size="9" fill="#c4dfd2">placeholder 16:10</text>
+</svg>
